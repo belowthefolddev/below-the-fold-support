@@ -12,7 +12,7 @@ Your progress and settings are stored on your device. If iCloud is available, th
 
 The release version sends a random installation identifier, app version, device category (phone or tablet), session length, game progress and choices, screen visits, coarse tap-grid counts, and performance and diagnostic summaries to our Cloudflare-hosted analytics service. Apple’s MetricKit supplies performance and diagnostic summaries, including launch time, memory use, and counts of crashes or hangs when available. The game does not include names, email addresses, precise location, advertising identifiers, or free-form text in these analytics batches.
 
-We use this information to understand gameplay and improve reliability. We do not use it for advertising or cross-app tracking. Analytics batches are retained for up to 12 months. Failed uploads may be stored on the device for up to seven days and retried. Cloudflare provides hosting and network services and may process connection information to operate and secure its service.
+We use this information to understand gameplay and improve reliability. We do not use it for advertising or cross-app tracking. Analytics batches are scheduled for deletion after 12 months during monthly cleanup. Failed uploads may be stored on the device for up to seven days and retried. Cloudflare provides hosting and network services and may process connection information to operate and secure its service.
 
 ## Game Center
 
