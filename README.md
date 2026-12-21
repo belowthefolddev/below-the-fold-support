@@ -10,7 +10,7 @@ Your progress and settings are stored on your device. If iCloud is available, th
 
 ## Analytics and diagnostics
 
-Sharing play data is optional. The game asks once, and collects nothing unless you choose Share. You can change your answer at any time in Settings, under Share play data. The game plays the same either way. Early TestFlight versions sent this data without asking.
+Sharing play data is optional. The game asks once, and collects nothing unless you choose Share. You can change your answer at any time in Settings, under Share play data. The game plays the same either way.
 
 If you share, the game sends a random installation identifier, app version, device category (phone or tablet), session length, game progress and choices, screen visits, coarse tap-grid counts, and performance and diagnostic summaries to our Cloudflare-hosted analytics service. Apple’s MetricKit supplies the performance and diagnostic summaries, including launch time, memory use, and counts of crashes or hangs when available. The game does not include names, email addresses, precise location, advertising identifiers, or free-form text in these analytics batches.
 
