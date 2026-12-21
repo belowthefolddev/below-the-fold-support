@@ -10,9 +10,13 @@ Your progress and settings are stored on your device. If iCloud is available, th
 
 ## Analytics and diagnostics
 
-The release version sends a random installation identifier, app version, device category (phone or tablet), session length, game progress and choices, screen visits, coarse tap-grid counts, and performance and diagnostic summaries to our Cloudflare-hosted analytics service. Apple’s MetricKit supplies performance and diagnostic summaries, including launch time, memory use, and counts of crashes or hangs when available. The game does not include names, email addresses, precise location, advertising identifiers, or free-form text in these analytics batches.
+Sharing play data is optional. The game asks once, and collects nothing unless you choose Share. You can change your answer at any time in Settings, under Share play data. The game plays the same either way. Early TestFlight versions sent this data without asking.
 
-We use this information to understand gameplay and improve reliability. We do not use it for advertising or cross-app tracking. Analytics batches are scheduled for deletion after 12 months during monthly cleanup. Failed uploads may be stored on the device for up to seven days and retried. Cloudflare provides hosting and network services and may process connection information to operate and secure its service.
+If you share, the game sends a random installation identifier, app version, device category (phone or tablet), session length, game progress and choices, screen visits, coarse tap-grid counts, and performance and diagnostic summaries to our Cloudflare-hosted analytics service. Apple’s MetricKit supplies the performance and diagnostic summaries, including launch time, memory use, and counts of crashes or hangs when available. The game does not include names, email addresses, precise location, advertising identifiers, or free-form text in these analytics batches.
+
+We use this information to understand gameplay and improve reliability. We do not use it for advertising or cross-app tracking. Analytics batches are scheduled for deletion after 12 months during monthly cleanup. Failed uploads may be stored on the device for up to seven days and retried.
+
+Cloudflare hosts the analytics service for us. Its [data processing terms](https://www.cloudflare.com/cloudflare-customer-dpa/) require it to keep the personal data they cover secure, use it only to provide its services, and not use it for marketing or advertising. Cloudflare may also process connection information to operate, secure and improve its services.
 
 ## Game Center
 
@@ -20,7 +24,9 @@ If you sign in to Game Center, the game submits achievement progress to Apple. A
 
 ## Your choices and requests
 
-You can manage Game Center and iCloud in your device settings. To ask about analytics or request deletion of data associated with an installation, email [belowthefold.dev@gmail.com](mailto:belowthefold.dev@gmail.com). Deleting the app removes its local installation identifier; it does not automatically delete previously submitted analytics.
+You can manage Game Center and iCloud in your device settings. To stop sharing play data, turn off Share play data in Settings. This also deletes the installation identifier and any unsent data from your device. Deleting the app does the same. Neither deletes data already sent, which is removed on the 12-month schedule.
+
+To ask about analytics or request earlier deletion, email [belowthefold.dev@gmail.com](mailto:belowthefold.dev@gmail.com). If the identifier has already been deleted from your device, we may not be able to tell which data came from it.
 
 ## Contact
 
