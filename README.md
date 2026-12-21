@@ -20,11 +20,11 @@ If you sign in to Game Center, the game submits achievement progress to Apple. A
 
 ## Your choices and requests
 
-You can manage Game Center and iCloud in your device settings. To ask about analytics or request deletion of data associated with an installation, contact us through the [support issue tracker](https://github.com/belowthefolddev/below-the-fold-support/issues). Please do not post personal information or identifiers in a public issue. We can arrange a private way to follow up. Deleting the app removes its local installation identifier; it does not automatically delete previously submitted analytics.
+You can manage Game Center and iCloud in your device settings. To ask about analytics or request deletion of data associated with an installation, email [belowthefold.dev@gmail.com](mailto:belowthefold.dev@gmail.com). Deleting the app removes its local installation identifier; it does not automatically delete previously submitted analytics.
 
 ## Contact
 
-For privacy questions or game support, use the [support issue tracker](https://github.com/belowthefolddev/below-the-fold-support/issues).
+For privacy questions or game support, email [belowthefold.dev@gmail.com](mailto:belowthefold.dev@gmail.com).
 
 ## Changes
 
