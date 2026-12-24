@@ -1,6 +1,6 @@
 # Below the Fold — Privacy Policy
 
-Effective December 21, 2026
+Effective December 23, 2026
 
 Below the Fold is a single-player game. This policy explains what information the game uses and how to contact us.
 
@@ -12,9 +12,9 @@ Your progress and settings are stored on your device. If iCloud is available, th
 
 Sharing play data is optional. The game asks once, and collects nothing unless you choose Share. You can change your answer at any time in Settings, under Share play data. The game plays the same either way.
 
-If you share, the game sends a random installation identifier, app version, device category (phone or tablet), session length, game progress and choices, screen visits, coarse tap-grid counts, and performance and diagnostic summaries to our Cloudflare-hosted analytics service. Apple’s MetricKit supplies the performance and diagnostic summaries, including launch time, memory use, and counts of crashes or hangs when available. The game does not include names, email addresses, precise location, advertising identifiers, or free-form text in these analytics batches.
+If you share, the game sends a random installation identifier, app version, device category (phone or tablet), session length, game progress and choices, screen visits, coarse tap-grid counts, and performance and diagnostic summaries to our Cloudflare-hosted analytics service. Apple’s MetricKit supplies the performance and diagnostic summaries, including launch time, memory use, counts of crashes or hangs, and technical crash details (the type of crash and where in the game’s code it happened) when available. The game also records when a session ended unexpectedly: the app version, which screen was open, how far into the session it was, and how many low-memory warnings there were. The game does not include names, email addresses, precise location, advertising identifiers, or free-form text in these analytics batches.
 
-We use this information to understand gameplay and improve reliability. We do not use it for advertising or cross-app tracking. Analytics batches are scheduled for deletion after 12 months during monthly cleanup. Failed uploads may be stored on the device for up to seven days and retried.
+We use this information to understand gameplay, find and fix crashes, and improve reliability. We do not use it for advertising or cross-app tracking. Analytics batches are scheduled for deletion after 12 months during monthly cleanup. Failed uploads may be stored on the device for up to seven days and retried. Up to eight crash or unexpected-end reports may also wait on the device until a later session is sent.
 
 Cloudflare hosts the analytics service for us. Its [data processing terms](https://www.cloudflare.com/cloudflare-customer-dpa/) require it to keep the personal data they cover secure, use it only to provide its services, and not use it for marketing or advertising. Cloudflare may also process connection information to operate, secure and improve its services.
 
