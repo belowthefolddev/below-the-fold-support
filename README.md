@@ -1,6 +1,6 @@
 # Below the Fold — Privacy Policy
 
-Effective December 23, 2026
+Effective December 24, 2026
 
 Below the Fold is a single-player game. This policy explains what information the game uses and how to contact us.
 
@@ -20,7 +20,11 @@ Cloudflare hosts the analytics service for us. Its [data processing terms](https
 
 ## Game Center
 
-If you sign in to Game Center, the game submits achievement progress to Apple. Apple handles Game Center and iCloud information under its own privacy policy.
+If you sign in to Game Center, the game submits achievement progress and your daily descent scores to Apple. Other players can see those scores beside your Game Center nickname on the leaderboards. Apple handles Game Center and iCloud information under its own privacy policy.
+
+## Pictures you share
+
+After some descents the game draws a picture of the result on your device. If you tap Share, it hands the picture to Apple’s share sheet, and it goes only where you send it. The first time you choose Save Image, iOS asks for permission to add to your photos. The game never reads your photos.
 
 ## Your choices and requests
 
